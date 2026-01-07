@@ -1,0 +1,27 @@
+{
+  "школа": [
+    "memes/school1.jpg",
+    "memes/school2.jpg",
+    "memes/school3.jpg"
+  ],
+  "работа": [
+    "memes/work1.jpg",
+    "memes/work2.jpg"
+  ],
+  "семья": [
+    "memes/family1.jpg",
+    "memes/family2.jpg"
+  ],
+  "черный_юмор": [
+    "memes/dark1.jpg",
+    "memes/dark2.jpg"
+  ],
+  "про_дружбу": [
+    "memes/friends1.jpg",
+    "memes/friends2.jpg"
+  ],
+  "студенты": [
+    "memes/students1.jpg",
+    "memes/students2.jpg"
+  ]
+}
